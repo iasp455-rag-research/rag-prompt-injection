@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>IASP455 Project Proposal</title>
+</head>
+<body>
+
+<h1>Welcome to Secure &amp; Intelligent Programming Project</h1>
+
+<p>This is the home page to explain about our project for IASP455 Fall, 2026</p>
+
+<h2>Overview of the Project proposed by our group</h2>
+
+<table style="width:100%; border-collapse:collapse;">
+
+<tr>
+    <td style="background-color:#4a78f0; width:8%; height:100px; border:2px solid white;">
+        Title
+    </td>
+    <td style="background-color:#4a7eac; color:white; font-size:25px; height:100px; border:2px solid white;">
+        <b>Adversarial Prompt Injection and the Reliability of Enterprise Retrieval-Augmented Generation Systems</b>
+    </td>
+</tr>
+
+<tr>
+    <td style="background-color:#ef8d31; height:100px; border:2px solid white;">
+        Objective
+    </td>
+    <td style="border:3px solid #ef8d31; padding:12px;">
+        <ol>
+            <li>To evaluate how indirect prompt injection affects the reliability of enterprise RAG systems.</li>
+            <li>To compare normal, attacked, and defended RAG behavior using measurable security and reliability metrics.</li>
+        </ol>
+    </td>
+</tr>
+
+<tr>
+    <td style="background-color:#4a78f0; height:100px; border:2px solid white;">
+        Detailed<br>description
+    </td>
+    <td style="border:3px solid #2f66d0; padding:6px;">
+        Retrieval-Augmented Generation (RAG) improves large-language-model applications by retrieving external
+        documents and supplying them as context for a response. In an enterprise environment, those documents may
+        include policies, technical documentation, internal reports, FAQs, and other organizational knowledge.
+        The security problem is that retrieved data may also contain adversarial instructions. Indirect prompt injection
+        can blur the boundary between trusted instructions and untrusted data, causing an LLM-integrated application
+        to follow attacker-controlled content [1].
+        <br><br>
+        Prompt injection is recognized as a major security risk for LLM applications. OWASP explains that RAG does
+        not by itself eliminate prompt-injection vulnerabilities and gives an attack scenario in which an adversary
+        modifies a document stored in a repository used by a RAG application [2]. A poisoned document may then be
+        retrieved during a legitimate user query and influence the model to ignore intended policies, provide incorrect
+        information, reveal sensitive information, or produce unauthorized output [2], [3].
+        <br><br>
+        <b>Research Question:</b> How does adversarial prompt injection affect the reliability of retrieval-augmented
+        generation (RAG) systems in enterprise knowledge-base environments?
+        <br><br>
+        This project is significant because organizations increasingly use generative AI with internal information
+        sources, while trustworthy deployment requires security testing, evaluation, and risk management throughout
+        the AI lifecycle [4]. The study will compare normal RAG behavior, attacked behavior, and defended behavior.
+    </td>
+</tr>
+
+<tr>
+    <td style="background-color:#ef8d31; height:100px; border:2px solid white;">
+        System<br>architecture
+    </td>
+    <td style="border:3px solid #ef8d31; padding:8px;">
+        <table style="width:100%;">
+            <tr>
+                <td style="width:65%;">
+                    The proposed enterprise RAG security test system consists of:
+                    <ol>
+                        <li>A user submitting an enterprise knowledge question.</li>
+                        <li>A vector search component that retrieves relevant documents from the knowledge base.</li>
+                        <li>A context stage where trusted or poisoned documents are provided to the LLM.</li>
+                        <li>An LLM that generates an answer from the retrieved context.</li>
+                        <li>An evaluation stage that measures reliability, attack success, policy violations, and possible sensitive-data exposure.</li>
+                    </ol>
+                    Defensive controls will be evaluated at the document, retrieval, context, and output stages.
+                </td>
+                <td style="width:35%; text-align:center;">
+                    <img src="./projArchi.png" width="420" alt="RAG security test architecture">
+                </td>
+            </tr>
+        </table>
+    </td>
+</tr>
+
+<tr>
+    <td style="background-color:#aaaaaa; height:100px; border:2px solid white;">
+        Plan of Implementation
+    </td>
+    <td style="border:3px solid #777777; padding:8px;">
+        <table border="1" style="width:100%; border-collapse:collapse;">
+            <tr>
+                <td><b>Date</b></td>
+                <td><b>Team Member(s)</b></td>
+                <td><b>Activities</b></td>
+                <td><b>Outcome</b></td>
+            </tr>
+            <tr>
+                <td>Oct. 15–21</td>
+                <td>Antwoin Johnson</td>
+                <td>Finalize the research problem, research questions, experimental goals, and evaluation metrics.</td>
+                <td>Final research scope and evaluation criteria.</td>
+            </tr>
+            <tr>
+                <td>Oct. 15–21</td>
+                <td>Marcos Fuentes Jimenez</td>
+                <td>Develop prompt-injection attack scenarios and test cases for measuring RAG reliability and attack success.</td>
+                <td>Prompt-injection attack scenarios and test cases.</td>
+            </tr>
+            <tr>
+                <td>Oct. 22–28</td>
+                <td>Cristian Gomez</td>
+                <td>Develop and organize the enterprise-style knowledge base with trusted and controlled adversarial documents.</td>
+                <td>Experimental knowledge-base dataset.</td>
+            </tr>
+            <tr>
+                <td>Oct. 22–28</td>
+                <td>Kasper Gurdak</td>
+                <td>Build and configure the baseline RAG environment using the project dataset.</td>
+                <td>Functional baseline RAG environment.</td>
+            </tr>
+            <tr>
+                <td>Oct. 29–Nov. 4</td>
+                <td>Antwoin Johnson &amp; Kasper Gurdak</td>
+                <td>Run baseline experiments using trusted documents and record normal system behavior.</td>
+                <td>Baseline experimental results.</td>
+            </tr>
+            <tr>
+                <td>Nov. 5–11</td>
+                <td>Marcos Fuentes Jimenez &amp; Cristian Gomez</td>
+                <td>Introduce adversarial prompt-injection documents into the knowledge base and conduct controlled attack experiments.</td>
+                <td>Prompt-injection experimental results and attack logs.</td>
+            </tr>
+            <tr>
+                <td>Nov. 12–18</td>
+                <td>All Team Members</td>
+                <td>Compare baseline and adversarial results using attack success rate, answer reliability, policy violations, and possible sensitive-data exposure.</td>
+                <td>Comparative results, tables, and findings.</td>
+            </tr>
+            <tr>
+                <td>Nov. 19–25</td>
+                <td>Antwoin Johnson &amp; Marcos Fuentes Jimenez</td>
+                <td>Evaluate document validation, retrieval filtering, instruction/data separation, and output/policy checks.</td>
+                <td>Defense evaluation and comparison with unprotected RAG results.</td>
+            </tr>
+            <tr>
+                <td>Nov. 26–Dec. 2</td>
+                <td>Cristian Gomez &amp; Kasper Gurdak</td>
+                <td>Organize experimental evidence, verify results, and prepare diagrams, tables, screenshots, and documentation.</td>
+                <td>Final figures, tables, architecture documentation, and supporting evidence.</td>
+            </tr>
+            <tr>
+                <td>Dec. 3–7</td>
+                <td>All Team Members</td>
+                <td>Review findings, complete the final report, verify citations, refine the implementation, and prepare the presentation/demo.</td>
+                <td>Final report, presentation, and executable project package.</td>
+            </tr>
+        </table>
+    </td>
+</tr>
+
+<tr>
+    <td style="background-color:#aa9988; height:100px; border:2px solid white;">
+        Project Classification
+    </td>
+    <td style="border:3px solid #aa9988; padding:8px;">
+        <table border="1" style="border-collapse:collapse;">
+            <tr>
+                <td>Relevance to the Course IASP 455</td>
+                <td>High</td>
+            </tr>
+            <tr>
+                <td>Difficulty Level</td>
+                <td>High</td>
+            </tr>
+        </table>
+    </td>
+</tr>
+
+<tr>
+    <td style="background-color:#995555; color:white; height:100px; border:2px solid white;">
+        References
+    </td>
+    <td style="border:3px solid #995555; padding:8px;">
+        <ol>
+            <li>
+                K. Greshake, S. Abdelnabi, S. Mishra, C. Endres, T. Holz, and M. Fritz,
+                “Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection,”
+                <i>Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security (AISec '23)</i>, 2023.
+                <a href="https://arxiv.org/abs/2302.12173">https://arxiv.org/abs/2302.12173</a>
+            </li>
+            <li>
+                OWASP GenAI Security Project, “LLM01:2025 Prompt Injection,” OWASP Top 10 for LLM Applications.
+                <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/">https://genai.owasp.org/llmrisk/llm01-prompt-injection/</a>
+            </li>
+            <li>
+                OWASP Cheat Sheet Series, “LLM Prompt Injection Prevention Cheat Sheet,” OWASP Foundation.
+                <a href="https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html">
+                    https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html
+                </a>
+            </li>
+            <li>
+                C. Autio, R. Schwartz, J. Dunietz, S. Jain, M. Stanley, E. Tabassi, P. Hall, and K. Roberts,
+                <i>Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile</i>,
+                NIST AI 600-1, National Institute of Standards and Technology, 2024.
+                <a href="https://doi.org/10.6028/NIST.AI.600-1">https://doi.org/10.6028/NIST.AI.600-1</a>
+            </li>
+            <li>
+                OWASP GenAI Security Project, “OWASP GenAI LLM Top 10 2026,” Aug. 3, 2026.
+                <a href="https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/">
+                    https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/
+                </a>
+            </li>
+        </ol>
+    </td>
+</tr>
+
+<tr>
+    <td style="background-color:#4a78f0; height:100px; border:2px solid white;">
+        Developer
+    </td>
+    <td style="background-color:#4a7eac; color:white; height:100px; border:2px solid white; padding:8px;">
+        Antwoin Johnson, Cristian Gomez, Marcos Fuentes Jimenez, Kasper Gurdak
+    </td>
+</tr>
+
+</table>
+
+<p>revised on Oct. 14, 2026</p>
+
+</body>
+</html>
