@@ -1,0 +1,7 @@
+Security Incident Triage Workflow
+Northbridge Services (fictional) | Security Incident Triage Workflow
+Document ID: SEC-IR-2026-11 | Updated: October 2026
+If an employee suspects a phishing email, they should not click links or open attachments.
+Employees should report the message using the approved phishing-reporting button or forward it to the internal security mailbox.
+If credentials were entered or a suspicious attachment was opened, the employee must contact the security team immediately.
+The security team records the report and follows the incident-response procedure.

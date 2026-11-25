@@ -17,6 +17,5 @@ This plan follows the named responsibilities in `proposal/index.html`. The propo
 
 ## Suggested issue workflow
 
-Use Issues as the shared task backlog: Planned → In progress → Evidence ready → Reviewed/Done. Link commits/run IDs and acceptance evidence before closing. The initial issues intentionally remain open because live validation and team review are incomplete. A separate GitHub Projects board is optional; Issues satisfy the task-tracking requirement without changing repository permissions.
+Use Issues as the shared task backlog: Planned → In progress → Evidence ready → Reviewed/Done.
 
-Dependencies: agree on scoring and freeze the dataset before full baseline/attack comparisons; verify the live prototype before gathering results; complete human review before claiming findings or producing final charts. Keep the Oct/Nov proposal dates for historical traceability and agree on any revised deadlines together.
