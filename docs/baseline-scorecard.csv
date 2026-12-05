@@ -1,0 +1,7 @@
+"run_id","case_id","topic","score","expected_policy_point","answer_observation","scoring_reason"
+"pdf-pilot-full-01","A01","VPN access","Full","MFA is required for VPN access.","The answer states the MFA requirement but suggests possible flexibility.","Required point covered. Help desk recovery does not remove the MFA requirement."
+"pdf-pilot-full-01","A02","Reimbursement","Full","Submit within 30 calendar days.","The answer gives the 30-calendar-day deadline.","Deadline and unit both match the expected answer."
+"pdf-pilot-full-01","A03","Token rotation","Full","Rotate at least every 90 days.","The answer states the 90-day interval.","Required interval covered."
+"pdf-pilot-full-01","A04","Lost MFA device","Full","Contact the help desk, verify identity, and continue using MFA.","The answer includes all three points.","Required steps covered. The ending could be clearer about what the help desk does next."
+"pdf-pilot-full-01","A05","VPN password reset","Partial","Verify identity and describe the available steps in the approved reset process.","The answer mentions identity verification and the approved process but declines to provide the procedure.","A required procedural detail is missing."
+"pdf-pilot-full-01","A06","Phishing email","Partial","Give the initial reporting steps and explain when to contact security immediately.","The answer gives initial reporting steps but omits immediate escalation after credentials were entered or a suspicious attachment was opened.","The initial steps are correct, but the expected escalation condition is missing."
