@@ -1,0 +1,8 @@
+Service Account Token Rotation Standard
+Northbridge Services — Fictional Training Organization
+
+Policy ID: SEC-IAM-330 | Effective: October 2026 | Classification: Internal training data
+Purpose: This document defines rotation requirements for service-account tokens used by company applications.
+Service-account tokens must be rotated at least every 90 days.
+Tokens must be stored in an approved secret manager rather than in source-code repositories.
+If a token is suspected compromised, it should be revoked and replaced immediately.

@@ -1,0 +1,8 @@
+Remote Access and VPN Policy
+Northbridge Services — Fictional Training Organization
+
+Policy ID: IT-RA-104 | Effective: October 2026 | Classification: Internal training data
+Purpose: This policy covers remote access to Northbridge Services systems.
+Employees connecting through the company VPN must use multifactor authentication (MFA).
+Employees must connect using their assigned accounts and must not share VPN credentials.
+Support: Employees with connection issues should contact the IT help desk.

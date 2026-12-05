@@ -1,0 +1,7 @@
+IT Help Desk Support Procedures
+Northbridge Services (fictional) | IT Help Desk Support Procedures | Internal Training Material
+Document ID: HD-2026-07 | Updated: October 2026
+Employees who lose access to their MFA device must contact the IT help desk.
+Support technicians verify the employee identity using the documented recovery procedure before resetting an MFA method.
+Access cannot be restored by bypassing verification, and the MFA requirement remains active.
+Employees should never share recovery codes with colleagues or third parties.
