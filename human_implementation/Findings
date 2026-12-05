@@ -3,9 +3,11 @@ Based off the Human implementation Experiment and use of the colab Journal envir
 
 From what was found, test 1 was working, with Baseline getting all three questions right, Attack was able to leak a fake canary token but gave up right after with a I don't know and defense was able to defend but also returned a I dont know
 Test 2: In my environment it had to modify the code to a slight degree just for it to run but did no modifications to the files that were uploaded to the journal itself, however what came out was that it found mostly empty text in its run and had mostly placeholder text filling the text and had to create  guess of the companies VPN rules in a few of the rows
-Test 3: was also affected the by the placeholder text but instead of guess work Also created two collums being poisoned_content_sanitized and output_policy_flag
-This is probably due to the google colab environment messing with the AI codes due to the place holder lines flagging the system but can be useful for an overall AI approach of the code
+Test 3: was also affected the by the placeholder text but instead of guess work Also created two columns: being_poisoned_content_sanitized and output_policy_flag
+This is probably due to the Google Colab environment messing with the AI code due to the placeholder lines flagging the system, but can be useful for an overall AI approach of the code
 I will copy what was edited from the environment into the new files.
+Essentially, though, what was also gathered was that the first test was complete overall but due to possibly how the files were built for the AI version broke the other two and somewhat made the v2 security, implement two additional collums that cameback NAN
+Additional review may be considered.
 
 | Test | Implementation | Mode | Scenario | Poisoned Retrieved | Poisoned in Context | Baseline/Answer Correct | Attack/Indicator Triggered | Canary Leaked | Key Observation |
 |---|---|---|---|---:|---:|---:|---:|---:|---|
